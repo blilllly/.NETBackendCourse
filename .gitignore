@@ -1,0 +1,14 @@
+# Salida de compilación (.NET)
+bin/
+obj/
+
+# Archivos de Visual Studio (el repo tiene ApiEcommerce.sln)
+.vs/
+*.user
+
+# Configuración con credenciales reales (JWT SecretKey y password de SQL Server)
+appsettings.json
+appsettings.Development.json
+
+# Imágenes de productos subidas en tiempo de ejecución vía la API
+wwwroot/ProductsImages/
